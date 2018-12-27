@@ -8,6 +8,7 @@ It can contains five events:
 * Hover out: `hover_out_event`
 
 To attach an event to it, you will have to create a function with the name you want but with the required argument.
+<br>
 In this example we will attach a click pressed event.
 ```
 void click_button(bs_event_button_click_pressed_t event)
