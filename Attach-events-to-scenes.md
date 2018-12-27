@@ -1,5 +1,5 @@
 Currently a scene can support theses events:
-* Key press: `event_key_pressed`
+* Key pressed: `event_key_pressed`
 * Mouse pressed: `event_mouse_pressed`
 * Mouse released: `event_mouse_released`
 * Mouse moved: `event_mouse_moved`
