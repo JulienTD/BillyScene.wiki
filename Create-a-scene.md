@@ -2,7 +2,7 @@ A scene is defined as an object named "bs_scene_t", it will contains all compone
 To create it you will have to choose an id, each id must be unique.
 
 ```
-bs_scene_t *scene = bs_create_scene("my custom id");
+bs_scene_t *scene = bs_scene_create("my custom id");
 ```
 
 Now that you have your scene, you can add components and attach events to it.<br>
