@@ -59,13 +59,13 @@ Renders a sprite.
 
 `bool bs_sprite_set_pos(bs_sprite_t *sprite, float x, float y)`  
 Sets the sprite position.  
-sprite: Sprite that should be affected.  
+`sprite`: Sprite that should be affected.  
 `x`: new x position.  
 `y`: new y position.  
 
 `bool bs_sprite_set_offset(bs_sprite_t *sprite, float offset_x, float offset_y)`  
 Sets the sprite offset.  
-sprite: Sprite to be affected.  
+`sprite`: Sprite to be affected.  
 `x`: new x offset.  
 `y`: new y offset.  
 
@@ -77,13 +77,13 @@ Sets the sprite scale.
 
 `bool bs_sprite_set_size(bs_sprite_t *sprite, int x, int y)`  
 Sets the sprite's size.  
-sprite: Sprite to be affected.  
+`sprite`: Sprite to be affected.  
 `x`: new width.  
 `y`: new height.  
 
 `bool bs_sprite_set_speed(bs_sprite_t *sprite, float x, float y)`  
 Sets the sprite's speed.  
-sprite: Sprite to be affected.  
+`sprite`: Sprite to be affected.  
 `x`: new x speed.  
 `y`: new y speed.  
 
