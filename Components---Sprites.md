@@ -4,7 +4,7 @@
 
 `typedef struct bs_sprite_s`  
 `{`  
-\t`char *id_sprite;`  
+    `char *id_sprite;`  
     `sfSprite *sprite;`  
     `sfTexture *texture;`  
     `sfVector2i size;`  
