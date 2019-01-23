@@ -72,22 +72,22 @@ sprite: Sprite to be affected.
 `bool bs_sprite_set_scale(bs_sprite_t *sprite, float x, float y)`
 Sets the sprite scale.  
 `sprite`: Sprite to be affected.  
-x: new x scale.  
-y: new y scale.  
+`x`: new x scale.  
+`y`: new y scale.  
 
 `bool bs_sprite_set_size(bs_sprite_t *sprite, int x, int y)`  
 Sets the sprite's size.  
 sprite: Sprite to be affected.  
-x: new width.  
-y: new height.  
+`x`: new width.  
+`y`: new height.  
 
 `bool bs_sprite_set_speed(bs_sprite_t *sprite, float x, float y)`  
 Sets the sprite's speed.  
 sprite: Sprite to be affected.  
-x: new x speed.  
-y: new y speed.  
+`x`: new x speed.  
+`y`: new y speed.  
 
 `void bs_sprite_destroy(bs_sprite_t *sprite)`  
 Destroys sprite.  
-sprite: Sprite to be destroyed.  
+`sprite`: Sprite to be destroyed.  
 
