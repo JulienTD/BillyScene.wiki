@@ -4,20 +4,20 @@
 
 `typedef struct bs_sprite_s`  
 `{`  
-    `char *id_sprite;`  
-    `sfSprite *sprite;`  
-    `sfTexture *texture;`  
-    `sfVector2i size;`  
-    `sfVector2f offset;`  
-    `sfVector2f pos;`  
-    `sfVector2f pos_s;`  
-    `sfVector2f scale;`  
-    `sfVector2f speed;`  
-    `bool is_init;`  
-    `bool enabled;`  
-    `char *curr_anim;`  
-    `bs_list_t *anims;`  
-    `sfRenderStates *rs;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`char *id_sprite;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfSprite *sprite;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfTexture *texture;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfVector2i size;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f offset;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f pos;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f pos_s;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f scale;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f speed;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`bool is_init;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`bool enabled;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`char *curr_anim;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`bs_list_t *anims;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`sfRenderStates *rs;`  
 `} bs_sprite_t;`  
 
 `id_sprite`: Is an unique indetifier.  
