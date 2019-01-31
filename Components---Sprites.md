@@ -69,7 +69,7 @@ Sets the sprite offset.
 `x`: new x offset.  
 `y`: new y offset.  
 
-`bool bs_sprite_set_scale(bs_sprite_t *sprite, float x, float y)`
+`bool bs_sprite_set_scale(bs_sprite_t *sprite, float x, float y)`  
 Sets the sprite scale.  
 `sprite`: Sprite to be affected.  
 `x`: new x scale.  
