@@ -9,6 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;`sfTexture *texture;`  
 &nbsp;&nbsp;&nbsp;&nbsp;`sfVector2i size;`  
 &nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f offset;`  
+&nbsp;&nbsp;&nbsp;&nbsp;`short layer;`  
 &nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f pos;`  
 &nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f pos_s;`  
 &nbsp;&nbsp;&nbsp;&nbsp;`sfVector2f scale;`  
@@ -20,19 +21,20 @@
 &nbsp;&nbsp;&nbsp;&nbsp;`sfRenderStates *rs;`  
 `} bs_sprite_t;`  
 
-`id_sprite`: Is an unique indetifier.  
+`id_sprite`: Is a unique identifier.  
 `sprite`: SFML sprite.  
 `texture`: SFML texture.  
 `size`: Size of the sprite.  
 `offset`: set the offset of the sprite.  
-`pos`: position of the sprite.  
+`layer`: Set the sprite layer (makes it possible to decide which component is over another component)  
+`pos`: the position of the sprite.  
 `pos_s`: ?.  
-`scale`: scale of the sprite.  
-`speed`: mouvement speed of the sprite.  
+`scale`: the scale of the sprite.  
+`speed`: movement speed of the sprite.  
 `is_init`: Internal value for the sprite renderer (shouldn't be modified but the user).  
 `enabled`: Boolean for if the sprite should be rendered.  
 `cur_anime`: Animation name that is being played.  
-`anims`: List of anims connected to the sprite.  
+`anims`: List of animation connected to the sprite.  
 `rs`: var to handle shaders.  
 
 ## Sprite Functions
@@ -90,4 +92,9 @@ Sets the sprite's speed.
 `void bs_sprite_destroy(bs_sprite_t *sprite)`  
 Destroys sprite.  
 `sprite`: Sprite to be destroyed.  
+
+`bool bs_sprite_set_layer(bs_sprite_t *sprite, short layer)`  
+Set the sprite layer.  
+`sprite`: Sprite to be affected.  
+`layer`: layer which you want to set the sprite.  
 
